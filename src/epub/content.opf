@@ -31,15 +31,15 @@
 		<dc:title id="title">Othello</dc:title>
 		<meta property="file-as" refines="#title">Othello</meta>
 		<dc:subject id="subject-1">Shakespeare, William, 1564-1616--Tragedies</dc:subject>
-		<dc:subject id="subject-2">Jealousy--Drama</dc:subject>
-		<dc:subject id="subject-3">Blacks in the theater</dc:subject>
-		<dc:subject id="subject-4">Interracial marriage--Drama</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85121053</meta>
+		<dc:subject id="subject-2">Jealousy--Drama</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008106058</meta>
+		<dc:subject id="subject-3">Blacks in the theater</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2015002827</meta>
+		<dc:subject id="subject-4">Interracial marriage--Drama</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008124067</meta>
 		<meta property="schema:genre">Drama</meta>
